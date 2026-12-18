@@ -1,0 +1,14 @@
+[data-era] {
+    cursor: pointer;
+    transition: outline-color .15s ease, background-color .15s ease, box-shadow .15s ease;
+}
+
+[data-era]:hover {
+    background-color: rgba(196, 154, 67, .10);
+}
+
+[data-era].qin-era-selected {
+    outline: 2px solid #c49a43 !important;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px rgba(196, 154, 67, .18) !important;
+}
